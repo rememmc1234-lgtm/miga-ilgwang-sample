@@ -808,3 +808,37 @@ body{padding-bottom:64px}
   ::-webkit-scrollbar-track{background:#EDE7DA}
   ::-webkit-scrollbar-thumb{background:#BDB2A1;border:3px solid #EDE7DA;border-radius:10px}
 }
+
+/* =========================================================
+   placeholder (AI) photos — 대체 사진 표시
+   실제 사장님 사진이 들어오기 전 임시 컷에만 붙입니다.
+   ========================================================= */
+.ph-media{position:relative;display:block;overflow:hidden;background:var(--ink-3)}
+.ph-media img{display:block;width:100%;filter:saturate(.88) brightness(.94) contrast(.98)}
+.ph-media::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(16,14,12,.42) 0%,rgba(16,14,12,.10) 34%,rgba(16,14,12,.06) 58%,rgba(16,14,12,.34) 100%),
+    repeating-linear-gradient(135deg,rgba(244,239,228,.05) 0 1px,transparent 1px 7px);
+}
+.ph-badge{
+  position:absolute;z-index:3;top:.62rem;left:.62rem;
+  display:inline-flex;align-items:center;gap:.34rem;
+  max-width:calc(100% - 1.24rem);
+  padding:.32rem .6rem .32rem .66rem;
+  border:1px solid rgba(244,239,228,.42);border-radius:999px;
+  background:rgba(16,14,12,.66);backdrop-filter:blur(7px);
+  font-size:.66rem;font-weight:600;line-height:1.2;letter-spacing:.01em;
+  color:#F7F3E9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  box-shadow:0 2px 10px rgba(0,0,0,.28);
+}
+.ph-badge::before{
+  content:"";flex:0 0 auto;width:.42rem;height:.42rem;border-radius:50%;
+  background:var(--ember-2,#C2622F);box-shadow:0 0 0 2px rgba(194,98,47,.22);
+}
+.room-space .ph-media img{aspect-ratio:4/3;object-fit:cover}
+@media (min-width:600px){.room-space .ph-media img{aspect-ratio:3/2}}
+.trail__media .ph-media img{aspect-ratio:3/2;object-fit:cover}
+@media (max-width:420px){
+  .ph-badge{font-size:.62rem;padding:.28rem .52rem .28rem .58rem}
+}
