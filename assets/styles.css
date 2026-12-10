@@ -304,7 +304,7 @@ h1,h2,h3,h4,p,figure{margin:0}
   background:transparent;
 }
 .sig-card__media{position:relative}
-.sig-card__media img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.sig-card__media img{width:100%;aspect-ratio:7/6;object-fit:cover}
 @media (min-width:600px){.sig-card__media img{aspect-ratio:4/5}}
 .sig-card__num{
   position:absolute;left:0;top:0;
