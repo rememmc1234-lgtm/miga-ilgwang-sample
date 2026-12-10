@@ -395,8 +395,9 @@ h1,h2,h3,h4,p,figure{margin:0}
 .rooms{position:relative}
 .room-grid{display:grid;gap:1px;background:var(--line-light);border:1px solid var(--line-light)}
 .room-card{
-  display:grid;gap:.55rem;align-content:start;
-  padding:1.5rem 1.4rem 1.35rem;
+  display:grid;grid-template-rows:auto auto 1fr auto;gap:.5rem;
+  align-items:start;
+  padding:1.35rem 1.3rem 1.25rem;
   background:var(--ink);
   transition:background .3s var(--ease);
   position:relative;
@@ -407,7 +408,7 @@ h1,h2,h3,h4,p,figure{margin:0}
 .room-card p{font-size:.82rem;line-height:1.72;color:var(--muted-light);min-height:3.4em}
 .room-card__link{
   display:inline-flex;align-items:center;gap:.45rem;
-  margin-top:.3rem;font-size:.75rem;font-weight:600;letter-spacing:.02em;color:var(--ember-2);
+  align-self:end;margin-top:.55rem;font-size:.75rem;font-weight:600;letter-spacing:.02em;color:var(--ember-2);
 }
 .room-card__link svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease)}
 .room-card:hover .room-card__link svg{transform:translateX(4px)}
@@ -677,12 +678,20 @@ body{padding-bottom:64px}
 .handoff__list span{font-size:.76rem;line-height:1.7;color:var(--muted)}
 .reserve-options{display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin:.95rem 0}
 .reserve-opt{
+  position:relative;
   display:grid;gap:.12rem;align-content:center;
-  padding:.72rem .75rem;
+  padding:.72rem 1.55rem .72rem .75rem;
   border:1px solid var(--line);
   background:var(--paper);
   transition:border-color .2s,background .2s,transform .2s var(--ease);
 }
+.reserve-opt::after{
+  content:"↗";
+  position:absolute;right:.6rem;top:50%;transform:translateY(-50%);
+  font-size:.85rem;color:var(--muted);
+  transition:color .2s,transform .2s var(--ease);
+}
+.reserve-opt:hover::after{color:var(--ember);transform:translate(1px,-50%)}
 .reserve-opt:hover{border-color:var(--ink);background:#fff;transform:translateY(-1px)}
 .reserve-opt__label{font-family:var(--serif);font-weight:600;font-size:.95rem}
 .reserve-opt__meta{font-size:.68rem;color:var(--muted)}
