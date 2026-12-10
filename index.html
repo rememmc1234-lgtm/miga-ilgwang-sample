@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>미가 기장일광본점 | 강원도 참숯에 구운 한우, 기장 일광 룸식당</title>
+<meta name="description" content="기장 일광, 20년 넘게 같은 자리에서 숯을 피운 고깃집. 최상위 등급 한우 1++와 보성녹돈, 강원도 참숯, 직접 기른 제철 채소. 개별 룸 2~90명·2층 단체 100명, 주차 20대 무료. 매일 11:00~21:30 (월요일 휴무)." />
+<meta name="theme-color" content="#100E0C" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="미가 기장일광본점" />
+<meta property="og:description" content="참숯 화로에 구운 한우. 기장 일광에서 스무 해를 이어온 룸식당." />
+<meta property="og:image" content="https://rememmc1234-lgtm.github.io/miga-ilgwang-sample/assets/exterior.jpg" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23100E0C'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23C2622F' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23C2622F'/%3E%3C/svg%3E" />
+<link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/NotoSerifKR-600.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/hero-grill.jpg" as="image" />
+<link rel="stylesheet" href="assets/styles.css" />
+<noscript><style>[data-reveal]{opacity:1 !important;transform:none !important}.tab__ink{display:none}</style></noscript>
+</head>
+<body>
+
+<!-- ===== 시연용 안내 ===== -->
+<div class="demo-badge" id="demoBadge" role="note">
+  <span class="demo-badge__dot" aria-hidden="true"></span>
+  <p><strong>사장님 시연용 샘플 페이지</strong>입니다 · <em>예약</em>은 매장 네이버 예약으로, <em>전화</em>는 매장 번호로 실제 연결됩니다.</p>
+  <button class="demo-badge__close" id="demoBadgeClose" type="button" aria-label="안내 닫기">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="미가 기장일광본점 홈으로">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>
+      </span>
+      <span class="brand__text">
+        <span class="brand__name">미가</span>
+        <span class="brand__sub">기장일광본점</span>
+      </span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="주요 메뉴">
+      <a href="#signature">시그니처</a>
+      <a href="#menu">메뉴</a>
+      <a href="#rooms">룸·단체</a>
+      <a href="#coupon">쿠폰</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+
+    <div class="header-actions">
+      <span class="status-chip" data-open-status hidden>
+        <span class="status-chip__dot"></span><span class="status-chip__text"></span>
+      </span>
+      <button class="btn btn--ember btn--sm" type="button" data-open="reserve">예약하기</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav" hidden>
+    <a href="#signature">시그니처</a>
+    <a href="#menu">메뉴</a>
+    <a href="#rooms">룸 · 단체</a>
+    <a href="#story">참숯과 상차림</a>
+    <a href="#coupon">단골 쿠폰</a>
+    <a href="#visit">오시는 길</a>
+    <div class="mobile-nav__foot">
+      <button class="btn btn--ember btn--block" type="button" data-open="reserve" data-close-nav>네이버 예약하기</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>기장 일광 · 참숯 화로구이</p>
+        <h1 class="hero__title">숯이 익혀온<br />스무 해의<br /><em>저녁</em></h1>
+        <p class="hero__lede">
+          최상위 등급 한우와 보성녹돈, 강원도 참숯.<br />
+          직접 기른 제철 채소로 차린 정갈한 상차림까지.<br />
+          기장 일광에서 20년 넘게 같은 자리에서.
+        </p>
+
+        <div class="hero__cta">
+          <button class="btn btn--ember btn--lg" type="button" data-open="reserve">
+            네이버 예약하기
+            <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </button>
+          <a class="btn btn--outline btn--light btn--lg" href="#menu">메뉴 보기</a>
+        </div>
+
+        <ul class="hero__facts">
+          <li><span class="dot-live" data-open-dot></span><span data-open-text>영업시간 확인 중</span></li>
+          <li>네이버 평점 <b>4.84</b> · 리뷰 1,382</li>
+        </ul>
+      </div>
+
+      <figure class="hero__media" data-reveal>
+        <span class="hero__side" aria-hidden="true">참숯 화로 · 한우 1++ · 보성녹돈</span>
+        <div class="hero__frame">
+          <img src="assets/hero-grill.jpg" width="1200" height="1500"
+               srcset="assets/hero-grill-640.jpg 640w, assets/hero-grill.jpg 1200w"
+               sizes="(max-width: 960px) 92vw, 42vw"
+               alt="참숯 화로 위에서 노릇하게 구워지는 두툼한 삼겹살과 피어오르는 연기" fetchpriority="high" />
+          <div class="hero__tag">
+            <span class="hero__tag-label">오늘의 상차림</span>
+            <span class="hero__tag-value">참숯 · 화로</span>
+          </div>
+        </div>
+      </figure>
+    </div>
+
+    <div class="hero__strip">
+      <div class="container strip-inner">
+        <div class="strip-item">
+          <span class="strip-item__k">영업시간</span>
+          <span class="strip-item__v">11:00 – 21:30 <b class="muted">(일 21:00)</b></span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-item__k">브레이크</span>
+          <span class="strip-item__v">15:00 – 16:30 <b class="muted">(토·일 없음)</b></span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-item__k">휴무</span>
+          <span class="strip-item__v">매주 월요일</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-item__k">주차</span>
+          <span class="strip-item__v">전용 20대 · 무료</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SIGNATURE ================= -->
+  <section class="section section--ivory" id="signature">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__line"></span>SIGNATURE</p>
+          <h2 class="display">한 상의 기준은<br />고기에서 시작됩니다</h2>
+        </div>
+        <p class="section-head__aside">
+          최상위 등급 한우 1++와 국내산 보성녹돈.<br />
+          부위마다 다른 두께와 불의 세기로.
+        </p>
+      </div>
+
+      <div class="sig-grid">
+        <article class="sig-card sig-card--tall" data-reveal>
+          <figure class="sig-card__media zoom-media">
+            <img src="assets/sig-beef.jpg" width="900" height="1125" alt="참숯 위에서 익어가는 한우 차돌박이" loading="lazy" />
+            <span class="sig-card__num">01</span>
+          </figure>
+          <div class="sig-card__body">
+            <h3>한우 1++ 등심 · 갈비살</h3>
+            <p>최상위 등급 한우만 골라 두툼하게 썰어 올립니다. 등심은 결을 살려, 갈비살은 한 입 크기로.</p>
+            <div class="sig-card__price"><span>등심</span><b>32,000<span class="won">원</span></b></div>
+            <div class="sig-card__price"><span>갈비살</span><b>32,000<span class="won">원</span></b></div>
+          </div>
+        </article>
+
+        <article class="sig-card" data-reveal>
+          <figure class="sig-card__media zoom-media">
+            <img src="assets/sig-pork.jpg" width="900" height="1125" alt="참숯 위에서 노릇하게 구워진 두툼칼집삼겹살" loading="lazy" />
+            <span class="sig-card__num">02</span>
+          </figure>
+          <div class="sig-card__body">
+            <h3>보성녹돈 두툼칼집삼겹살</h3>
+            <p>네이버 주간 인기 1위. 칼집을 넣어 속까지 고르게, 겉은 바삭하게.</p>
+            <div class="sig-card__price"><span>1인분</span><b>12,000<span class="won">원</span></b></div>
+          </div>
+        </article>
+
+        <article class="sig-card" data-reveal>
+          <figure class="sig-card__media zoom-media">
+            <img src="assets/sig-doenjang.jpg" width="900" height="1125" alt="검은 뚝배기에 끓는 차돌된장찌게" loading="lazy" />
+            <span class="sig-card__num">03</span>
+          </figure>
+          <div class="sig-card__body">
+            <h3>차돌된장찌게</h3>
+            <p>고기를 덜어낸 자리에 끓여 올리는 마지막 한 그릇. 구수한 된장에 차돌박이를 더했습니다.</p>
+            <div class="sig-card__price"><span>1그릇</span><b>10,000<span class="won">원</span></b></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="fineprint fineprint--center">가격은 네이버 플레이스 메뉴(2026.10.15 기준)입니다. 부위·중량과 매장 사정에 따라 달라질 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= MENU ================= -->
+  <section class="section section--paper" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__line"></span>MENU</p>
+          <h2 class="display">오늘의 메뉴</h2>
+        </div>
+        <p class="section-head__aside">
+          고기는 부위별로, 마무리는 한 그릇으로.<br />
+          평일 점심에는 불고기 정식도 준비합니다.
+        </p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="메뉴 분류">
+        <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">전체</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="beef">한우</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="pork">한돈</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="side">식사 · 사이드</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="lunch">평일 점심특선</button>
+        <span class="tab__ink" aria-hidden="true"></span>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <div class="menu-group" data-cat="beef">
+          <h3 class="menu-group__title"><span>01</span> 한우 · 1++ 등급</h3>
+          <ul class="menu-list">
+            <li class="menu-item menu-item--hero">
+              <div class="menu-item__main">
+                <span class="menu-item__name">미가 한우모듬 <em>등심 · 갈비살 · 살치살 · 안창살</em> <span class="badge">대표</span></span>
+                <span class="menu-item__desc">네 부위를 한 번에. 처음 오셨다면 이 한 접시</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">207,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">한우 1++ 등심</span>
+                <span class="menu-item__desc">결을 살려 두툼하게 썬 등심</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">32,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">한우 1++ 갈비살</span>
+                <span class="menu-item__desc">한 입에 들어오는 크기, 씹을수록 진한 육즙</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">32,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">한우 1++ 양념갈비살</span>
+                <span class="menu-item__desc">간장 양념에 하루 재워낸 갈비살</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">32,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">한우 1++ 차돌박이</span>
+                <span class="menu-item__desc">얇게 저며 불에 살짝만</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">27,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">한우 1++ 갈비꽃살 <em>한정</em></span>
+                <span class="menu-item__desc">갈비 사이 살코기, 하루 물량 한정</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">39,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">한우 1++ 안창살 <em>한정</em></span>
+                <span class="menu-item__desc">한 마리에서 몇 점뿐인 부위</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">45,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">한우 육회 <em>小 / 大</em></span>
+                <span class="menu-item__desc">당일 손질한 한우를 참기름에</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">30,000<span>~</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">한우 육사시미 <em>小 / 大</em></span>
+                <span class="menu-item__desc">결대로 썰어낸 생고기, 소금과 들기름에</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">30,000<span>~</span></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group" data-cat="pork">
+          <h3 class="menu-group__title"><span>02</span> 한돈 · 국내산 보성녹돈</h3>
+          <ul class="menu-list">
+            <li class="menu-item menu-item--hero">
+              <div class="menu-item__main">
+                <span class="menu-item__name">두툼칼집삼겹살 <span class="badge">주간 인기 1위</span></span>
+                <span class="menu-item__desc">칼집을 넣어 속까지 고르게 익힌 두툼한 삼겹</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">12,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">보성녹돈 삼겹살</span>
+                <span class="menu-item__desc">녹차를 먹여 키운 돼지, 잡내 없이 담백하게</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">12,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">꽃항정살</span>
+                <span class="menu-item__desc">목덜미 살의 쫄깃한 식감</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">수제양념돼지갈비</span>
+                <span class="menu-item__desc">매장에서 직접 만든 양념에 재운 돼지갈비</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">13,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">미가 한돈 · 차돌 모음 <em>삼겹 · 항정 · 한우 차돌박이</em></span>
+                <span class="menu-item__desc">한우와 한돈을 함께, 취향대로 골라 먹는 한 상</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">104,000<span>원</span></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group" data-cat="side">
+          <h3 class="menu-group__title"><span>03</span> 식사 · 사이드</h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">차돌된장찌게</span>
+                <span class="menu-item__desc">차돌박이를 넣고 끓인 구수한 된장찌게</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">10,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">된장찌게</span>
+                <span class="menu-item__desc">고기와 함께 먹는 기본 된장찌게</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">3,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">아기된장찌게</span>
+                <span class="menu-item__desc">아이도 먹을 수 있게 맵지 않게 끓인 된장찌게</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">3,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">물막국수</span>
+                <span class="menu-item__desc">고기 뒤에 시원하게 넘기는 한 그릇</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">8,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">비빔막국수</span>
+                <span class="menu-item__desc">새콤달콤한 양념에 비벼 먹는 막국수</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">9,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">하이볼 <em>기본 / 얼그레이</em></span>
+                <span class="menu-item__desc">기름진 고기 뒤에 시원하게</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">8,000<span>원</span></span>
+            </li>
+          </ul>
+          <p class="menu-note">콜키지 무료 · 직접 가져오신 술을 편하게 드실 수 있습니다.</p>
+        </div>
+
+        <div class="menu-group" data-cat="lunch">
+          <h3 class="menu-group__title"><span>04</span> 평일 점심특선 <em class="menu-group__tag">주말 · 공휴일 제외</em></h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">한우 불고기 정식</span>
+                <span class="menu-item__desc">한우 불고기에 정갈한 반찬을 곁들인 한 상</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">13,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">섞어 불고기 정식</span>
+                <span class="menu-item__desc">한우와 한돈을 함께 볶아낸 불고기</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">12,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">돼지 불고기 정식</span>
+                <span class="menu-item__desc">매일 점심에만 만나는 부담 없는 한 끼</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">11,000<span>원</span></span>
+            </li>
+          </ul>
+          <p class="menu-note">평일 11:00 – 15:00 · 네이버 예약에서 점심특선 예약도 가능합니다(룸은 전화 문의).</p>
+        </div>
+      </div>
+
+      <div class="menu-fineprint">
+        <p>가격과 구성은 네이버 플레이스 메뉴(2026.10.15 업데이트)를 그대로 옮겼습니다. 실제 방문 전 매장에 한 번 더 확인하시면 가장 정확합니다.</p>
+        <a class="btn btn--ink" href="https://map.naver.com/p/entry/place/1663201608" target="_blank" rel="noopener">네이버 플레이스에서 메뉴 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ROOMS ================= -->
+  <section class="section section--ink rooms" id="rooms">
+    <div class="container">
+      <div class="section-head section-head--light">
+        <div>
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>ROOMS &amp; GROUPS</p>
+          <h2 class="display display--light">문을 닫으면<br />우리 자리만 남습니다</h2>
+        </div>
+        <p class="section-head__aside section-head__aside--light">
+          상견례, 부모님 생신, 회식, 단체 모임.<br />
+          인원에 맞는 룸을 골라 예약하세요.
+        </p>
+      </div>
+
+      <div class="room-grid">
+        <a class="room-card" href="https://m.booking.naver.com/booking/6/bizes/1256966/items/6256901?area=ple&lang=ko&theme=place" target="_blank" rel="noopener" data-reveal>
+          <span class="room-card__cap">2 – 8명</span>
+          <h3>소규모 룸</h3>
+          <p>생일, 상견례, 조용한 저녁. 문을 닫고 이야기하기 좋은 작은 방.</p>
+          <span class="room-card__link">네이버 예약 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+
+        <a class="room-card" href="https://m.booking.naver.com/booking/6/bizes/1256966/items/6257080?area=ple&lang=ko&theme=place" target="_blank" rel="noopener" data-reveal>
+          <span class="room-card__cap">6 – 100명</span>
+          <h3>단체 룸</h3>
+          <p>가족 모임과 회식. 6인부터 넓은 룸으로 안내합니다.</p>
+          <span class="room-card__link">네이버 예약 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+
+        <a class="room-card" href="https://m.booking.naver.com/booking/6/bizes/1256966/items/6286790?area=ple&lang=ko&theme=place" target="_blank" rel="noopener" data-reveal>
+          <span class="room-card__cap">12 – 100명</span>
+          <h3>단체 예약</h3>
+          <p>2층 단체 공간, 마이크와 스마트 모니터. 40명부터 2층 전체 대관.</p>
+          <span class="room-card__link">네이버 예약 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+
+        <a class="room-card" href="https://m.booking.naver.com/booking/6/bizes/1256966/items/8133754?area=ple&lang=ko&theme=place" target="_blank" rel="noopener" data-reveal>
+          <span class="room-card__cap">1 – 100명 · 평일 점심특선</span>
+          <h3>홀</h3>
+          <p>룸 없이 가볍게. 점심특선과 저녁 모두 홀 예약이 가능합니다.</p>
+          <span class="room-card__link">네이버 예약 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+
+      <div class="room-space">
+        <figure class="zoom-media" data-reveal>
+          <img src="assets/space-2f.jpg" width="1600" height="1066" alt="미가 2층 단체 홀과 개별 룸 문" loading="lazy" />
+          <figcaption>2층 단체 홀 · 최대 100명 · 마이크 · 스마트 모니터</figcaption>
+        </figure>
+        <ul class="room-facts" data-reveal>
+          <li><span>01</span><div><strong>개별 룸 2~90명</strong><p>룸 수가 많아 당일에도 자리가 나는 편입니다.</p></div></li>
+          <li><span>02</span><div><strong>2층 전체 대관 40~100명</strong><p>회사 행사·가족 잔치. 음향과 화면을 그대로 씁니다.</p></div></li>
+          <li><span>03</span><div><strong>반려동물은 룸으로</strong><p>홀은 반려동물 동반이 어렵고, 룸은 예약이 필요합니다. 대형견은 어렵습니다.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STORY ================= -->
+  <section class="section section--ivory story" id="story">
+    <div class="container">
+      <div class="split">
+        <div class="split__body" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__line"></span>CHARCOAL &amp; TABLE</p>
+          <h2 class="display">불은 강원도 참숯,<br />채소는 직접 기릅니다</h2>
+          <p class="lede">
+            고기만 좋아서는 한 상이 되지 않습니다.
+            강원도 참숯으로 잡은 불, 직접 재배한 제철 채소, 정성을 담아 차려내는 상차림.
+            스무 해 동안 바꾸지 않은 세 가지입니다.
+          </p>
+          <ul class="story-list">
+            <li><b>강원도 참숯</b><span>연기가 적고 불이 오래갑니다. 잡숫는 동안 고기가 식지 않게.</span></li>
+            <li><b>직접 기른 제철 채소</b><span>쌈과 겉절이까지 매장에서 손질해 올립니다.</span></li>
+            <li><b>정갈한 상차림</b><span>기본 상차림부터 한정식집처럼. 반찬 간이 고기와 잘 맞습니다.</span></li>
+          </ul>
+        </div>
+
+        <div class="split__media-col">
+          <figure class="split__media zoom-media" data-reveal>
+            <img src="assets/table-setting.jpg" width="1000" height="1250" alt="미가의 정갈한 상차림이 차려진 테이블" loading="lazy" />
+          </figure>
+          <figure class="split__media split__media--small zoom-media" data-reveal>
+            <img src="assets/charcoal.jpg" width="900" height="900" alt="화로 안에서 붉게 타오르는 참숯" loading="lazy" />
+            <figcaption>참숯은 불을 오래 붙들고 있습니다</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRAIL ================= -->
+  <section class="trail">
+    <div class="container trail__inner">
+      <div class="trail__copy" data-reveal>
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>AFTER DINNER</p>
+        <h2 class="display display--tight display--light">식사 뒤 700미터,<br />숲길 한 바퀴</h2>
+        <p>매장 바로 옆, 일광유원지 황톳길 692m. 고기 냄새를 털고 걷기 좋은 코스가 이어집니다.</p>
+      </div>
+      <figure class="trail__media zoom-media" data-reveal>
+        <img src="assets/trail.jpg" width="1200" height="800" alt="미가 옆 일광유원지 황톳길 안내판과 숲길" loading="lazy" />
+        <figcaption>일광유원지 황톳길 · 총 692m · 매장에서 바로</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= COUPON ================= -->
+  <section class="section section--paper coupon-section" id="coupon">
+    <div class="container coupon-wrap">
+      <div class="coupon-copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__line"></span>FOR OUR REGULARS</p>
+        <h2 class="display">다시 오고 싶은 이유,<br />한 장으로</h2>
+        <p class="lede">
+          계산 전에 이 화면을 직원분께 보여주세요.
+          테이블마다 한 번, 문구는 사장님이 원하는 대로 바꿔 계속 쓸 수 있습니다.
+        </p>
+        <p class="fineprint">
+          기본 문구는 매장에서 실제로 운영 중인 네이버 쿠폰(테이블당 음료 및 주류 1병)과 같습니다 ·
+          방문 1회 테이블당 1매 · 다른 할인과 중복 불가
+        </p>
+      </div>
+
+      <div class="coupon-stage" data-reveal>
+        <div class="coupon" id="couponCard" role="button" tabindex="0" aria-label="쿠폰 크게 보기">
+          <div class="coupon__left">
+            <span class="coupon__eyebrow">MIGA · ILGWANG</span>
+            <span class="coupon__title">단골 감사 쿠폰</span>
+            <span class="coupon__gift" id="couponGift">테이블당 음료 및 주류 1병</span>
+            <span class="coupon__hint">이 화면을 직원분께 보여주세요</span>
+          </div>
+          <div class="coupon__right">
+            <span class="coupon__seal">1<span>회</span></span>
+            <span class="coupon__stamp">SERVICE</span>
+          </div>
+          <span class="coupon__notch coupon__notch--top" aria-hidden="true"></span>
+          <span class="coupon__notch coupon__notch--bottom" aria-hidden="true"></span>
+        </div>
+
+        <div class="coupon-owner">
+          <span class="coupon-owner__label">사장님 미리보기 · 문구를 눌러 확인하세요</span>
+          <div class="coupon-owner__options" role="group" aria-label="쿠폰 혜택 선택">
+            <button class="pill is-active" type="button" data-coupon="테이블당 음료 및 주류 1병">음료·주류 1병</button>
+            <button class="pill" type="button" data-coupon="차돌된장찌게 1개 서비스">차돌된장찌게</button>
+            <button class="pill" type="button" data-coupon="물막국수 1개 서비스">물막국수</button>
+            <button class="pill" type="button" data-coupon="한우 육회 맛보기 1접시">육회 맛보기</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= QR ================= -->
+  <section class="section section--ink qr-section" id="qr">
+    <div class="container qr-wrap">
+      <div class="qr-copy" data-reveal>
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>TABLE QR</p>
+        <h2 class="display display--light">테이블 위의<br />QR 한 장</h2>
+        <p class="lede lede--light">
+          테이블마다 QR을 붙여두면 손님은 앉은 자리에서 메뉴·쿠폰·예약을 바로 확인합니다.
+          같은 주소를 인스타그램 프로필과 명함, 전단지에 그대로 쓰실 수 있습니다.
+        </p>
+        <ul class="qr-steps">
+          <li><span>01</span> QR 촬영</li>
+          <li><span>02</span> 메뉴 · 쿠폰 확인</li>
+          <li><span>03</span> 화면에서 바로 예약</li>
+        </ul>
+        <button class="btn btn--outline btn--light" type="button" data-open="qr">QR 크게 보기</button>
+      </div>
+
+      <div class="qr-card" data-reveal>
+        <div class="qr-card__inner">
+          <img src="assets/qr-code.png" width="420" height="420" alt="미가 기장일광본점 샘플 홈페이지로 연결되는 QR 코드" loading="lazy" />
+          <p class="qr-card__title">미가 기장일광본점</p>
+          <p class="qr-card__url">rememmc1234-lgtm.github.io/miga-ilgwang-sample</p>
+          <p class="qr-card__note">휴대폰 카메라로 비춰보세요</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VISIT ================= -->
+  <section class="section section--ivory visit" id="visit">
+    <div class="container">
+      <div class="visit-grid">
+        <div class="visit-info" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__line"></span>VISIT</p>
+          <h2 class="display">일광역에서 5분,<br />국민체육센터 바로 옆</h2>
+
+          <dl class="info-list">
+            <div>
+              <dt>주소</dt>
+              <dd>부산광역시 기장군 일광읍 원당2길 30-1</dd>
+            </div>
+            <div>
+              <dt>전화</dt>
+              <dd><a href="tel:+82517288811">051-728-8811</a> <span class="muted">· 네이버 안심번호 0507-1441-8815</span></dd>
+            </div>
+            <div>
+              <dt>주차</dt>
+              <dd>전용 주차 20대 이상 · 무료 <span class="muted">(만차 시 옆 군민체육센터)</span></dd>
+            </div>
+            <div>
+              <dt>결제</dt>
+              <dd>카드 · 지역화폐(카드형) · 제로페이</dd>
+            </div>
+            <div>
+              <dt>예약</dt>
+              <dd>네이버 예약 <span class="muted">(홀 · 룸 · 단체, 신청 후 확정)</span></dd>
+            </div>
+          </dl>
+
+          <div class="visit-actions">
+            <button class="btn btn--ember btn--lg" type="button" data-open="reserve">예약하기</button>
+            <a class="btn btn--outline btn--lg" href="https://map.naver.com/p/entry/place/1663201608" target="_blank" rel="noopener">네이버 지도로 길찾기</a>
+          </div>
+        </div>
+
+        <div class="visit-side" data-reveal>
+          <div class="hours-card">
+            <div class="hours-card__head">
+              <span>영업시간</span>
+              <span class="status-chip status-chip--inline" data-open-status hidden><span class="status-chip__dot"></span><span class="status-chip__text"></span></span>
+            </div>
+            <ul class="hours-list" id="hoursList">
+              <li data-day="1"><span>월</span><b class="is-closed">정기휴무</b></li>
+              <li data-day="2"><span>화</span><b>11:00 – 21:30</b><em>브레이크 15:00–16:30 · LO 20:20</em></li>
+              <li data-day="3"><span>수</span><b>11:00 – 21:30</b><em>브레이크 15:00–16:30 · LO 20:20</em></li>
+              <li data-day="4"><span>목</span><b>11:00 – 21:30</b><em>브레이크 15:00–16:30 · LO 20:20</em></li>
+              <li data-day="5"><span>금</span><b>11:00 – 21:30</b><em>브레이크 15:00–16:30 · LO 20:20</em></li>
+              <li data-day="6"><span>토</span><b>11:00 – 21:30</b><em>LO 20:20</em></li>
+              <li data-day="0"><span>일</span><b>11:00 – 21:00</b><em>LO 19:50</em></li>
+            </ul>
+            <p class="hours-card__note">매주 월요일 휴무 · 네이버 플레이스 기준</p>
+          </div>
+
+          <div class="map-card">
+            <div class="map-card__grid" aria-hidden="true"></div>
+            <span class="map-card__pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <div class="map-card__label">
+              <strong>미가 기장일광본점</strong>
+              <span>기장군 일광읍 원당2길 30-1</span>
+            </div>
+            <span class="map-card__station">일광역 차량 5분 · 일광해수욕장 10분</span>
+          </div>
+
+          <a class="insta-link" href="https://www.instagram.com/miga__official" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.2"/></svg>
+            인스타그램 @miga__official
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand__name">미가</span>
+      <span class="brand__sub">기장일광본점</span>
+    </div>
+    <div class="footer-meta">
+      <p>부산광역시 기장군 일광읍 원당2길 30-1</p>
+      <p>11:00 – 21:30 · 매주 월요일 휴무 · 051-728-8811</p>
+    </div>
+    <p class="footer-note">
+      본 페이지는 <b>사장님 시연용 샘플</b>입니다. <b>예약</b>은 매장 네이버 예약으로, <b>전화</b>는 매장 번호로 실제 연결되어 있으며,
+      메뉴·가격·사진·문구는 모두 매장에 맞게 수정해 드립니다.
+    </p>
+  </div>
+</footer>
+
+<!-- 모바일 고정 액션바 -->
+<div class="actionbar" aria-label="빠른 메뉴">
+  <a class="actionbar__item" href="tel:+82517288811">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 3.7-2 1.6a12 12 0 0 0 5.9 5.9l1.6-2 3.7 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg>
+    <span>전화</span>
+  </a>
+  <a class="actionbar__item" href="https://map.naver.com/p/entry/place/1663201608" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+    <span>길찾기</span>
+  </a>
+  <button class="actionbar__item" type="button" data-open="coupon">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 3"/></svg>
+    <span>쿠폰</span>
+  </button>
+  <button class="actionbar__item actionbar__item--primary" type="button" data-open="reserve">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3.5v3M16 3.5v3"/></svg>
+    <span>예약</span>
+  </button>
+</div>
+
+<!-- ============ 예약 시트 · 네이버 예약 연결 ============ -->
+<div class="modal" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="reserveTitle" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel modal__panel--reserve">
+    <button class="modal__close" type="button" aria-label="닫기" data-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <div class="modal__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>RESERVATION</p>
+      <h2 class="modal__title" id="reserveTitle">예약은 <em>네이버 예약</em>으로<br />바로 이어집니다</h2>
+      <p class="modal__sub">이 페이지는 예약을 따로 받지 않습니다. 원하는 자리를 고르면 네이버 예약으로 넘어가고, 신청은 매장 예약 장부에 그대로 들어갑니다.</p>
+    </div>
+
+    <div class="handoff">
+      <p class="handoff__badge">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+        이중 예약 없음 · 예약 장부는 하나
+      </p>
+      <ul class="handoff__list">
+        <li>
+          <strong>네이버 예약 = 매장 장부</strong>
+          <span>손님이 고른 날짜·시간·인원이 매장 예약 현황에 그대로 쌓입니다.</span>
+        </li>
+        <li>
+          <strong>찬 자리는 바로 보임</strong>
+          <span>이미 예약된 시간대는 네이버 예약에서 선택되지 않습니다.</span>
+        </li>
+        <li>
+          <strong>취소·변경도 그대로</strong>
+          <span>손님이 네이버 예약에서 직접 취소·변경하고, 매장은 알림으로 확인합니다.</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="reserve-options">
+      <a class="reserve-opt" href="https://m.booking.naver.com/booking/6/bizes/1256966/items/8133754?area=ple&lang=ko&theme=place" target="_blank" rel="noopener">
+        <span class="reserve-opt__label">홀</span>
+        <span class="reserve-opt__meta">1 – 100명 · 평일 점심특선</span>
+      </a>
+      <a class="reserve-opt" href="https://m.booking.naver.com/booking/6/bizes/1256966/items/6256901?area=ple&lang=ko&theme=place" target="_blank" rel="noopener">
+        <span class="reserve-opt__label">소규모 룸</span>
+        <span class="reserve-opt__meta">2 – 8명</span>
+      </a>
+      <a class="reserve-opt" href="https://m.booking.naver.com/booking/6/bizes/1256966/items/6257080?area=ple&lang=ko&theme=place" target="_blank" rel="noopener">
+        <span class="reserve-opt__label">단체 룸</span>
+        <span class="reserve-opt__meta">6 – 100명</span>
+      </a>
+      <a class="reserve-opt" href="https://m.booking.naver.com/booking/6/bizes/1256966/items/6286790?area=ple&lang=ko&theme=place" target="_blank" rel="noopener">
+        <span class="reserve-opt__label">단체 예약</span>
+        <span class="reserve-opt__meta">12 – 100명 · 30명 이상 전화</span>
+      </a>
+    </div>
+
+    <div class="handoff__actions">
+      <a class="btn btn--outline btn--block" href="tel:+82517288811">전화 문의 · 051-728-8811</a>
+    </div>
+
+    <p class="reserve-demo">신청 후 확정 · 노쇼 시 테이블당 1만원 · 반려동물은 룸 예약 필수</p>
+  </div>
+</div>
+
+<!-- ============ 쿠폰 시트 ============ -->
+<div class="modal" id="couponModal" role="dialog" aria-modal="true" aria-labelledby="couponTitle" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel modal__panel--coupon">
+    <button class="modal__close" type="button" aria-label="닫기" data-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>COUPON</p>
+      <h2 class="modal__title" id="couponTitle">단골 감사 쿠폰</h2>
+    </div>
+
+    <div class="coupon coupon--modal">
+      <div class="coupon__left">
+        <span class="coupon__eyebrow">MIGA · ILGWANG</span>
+        <span class="coupon__title">단골 감사 쿠폰</span>
+        <span class="coupon__gift" id="couponGiftModal">테이블당 음료 및 주류 1병</span>
+        <span class="coupon__hint">이 화면을 직원분께 보여주세요</span>
+      </div>
+      <div class="coupon__right">
+        <span class="coupon__seal">1<span>회</span></span>
+        <span class="coupon__stamp">SERVICE</span>
+      </div>
+      <span class="coupon__notch coupon__notch--top" aria-hidden="true"></span>
+      <span class="coupon__notch coupon__notch--bottom" aria-hidden="true"></span>
+    </div>
+
+    <p class="modal__sub modal__sub--center">화면 밝기를 최대로 올리면 계산대에서 더 잘 보입니다.</p>
+    <button class="btn btn--ink btn--block" type="button" data-close>확인</button>
+  </div>
+</div>
+
+<!-- ============ QR 시트 ============ -->
+<div class="modal" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrTitle" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel modal__panel--qr">
+    <button class="modal__close" type="button" aria-label="닫기" data-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>TABLE QR</p>
+      <h2 class="modal__title" id="qrTitle">테이블 QR 미리보기</h2>
+      <p class="modal__sub">실제 제작 시 테이블 카드·스탠드·인스타그램 프로필 링크로 같은 주소를 씁니다.</p>
+    </div>
+    <div class="qr-card qr-card--modal">
+      <div class="qr-card__inner">
+        <img src="assets/qr-code.png" width="420" height="420" alt="샘플 홈페이지 QR 코드 확대" />
+        <p class="qr-card__title">미가 기장일광본점</p>
+        <p class="qr-card__url">rememmc1234-lgtm.github.io/miga-ilgwang-sample</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
